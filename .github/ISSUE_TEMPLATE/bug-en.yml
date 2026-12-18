@@ -1,0 +1,41 @@
+name: Report a bug
+description: Report a problem with any of my apps on the App Store.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Start the title with the app’s name and describe one problem per report.
+        **Reports are public.** Remove personal information from text, screenshots and logs.
+  - type: input
+    id: app
+    attributes:
+      label: App name
+      description: Use the name shown on the App Store.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Include the build number if you know it.
+  - type: input
+    id: device
+    attributes:
+      label: Device model and operating system version
+      placeholder: iPhone 15, iOS 18.5
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What did you do just before the problem occurred? How often does it happen?
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+      description: Include the exact error message if one appeared.
+    validations:
+      required: true

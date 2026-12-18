@@ -1,0 +1,41 @@
+name: Signaler un bogue
+description: Signaler un problème dans l’une de mes applications disponibles sur l’App Store.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Commencez le titre par le nom de l’application et ouvrez un ticket par problème.
+        **Les tickets sont publics.** Retirez toute information personnelle du texte, des captures d’écran et des journaux de diagnostic.
+  - type: input
+    id: app
+    attributes:
+      label: Nom de l’application
+      description: Indiquez le nom affiché sur l’App Store.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version de l’application
+      description: Ajoutez le numéro de build si vous le connaissez.
+  - type: input
+    id: device
+    attributes:
+      label: Modèle de l’appareil et version du système
+      placeholder: iPhone 15, iOS 18.5
+  - type: textarea
+    id: steps
+    attributes:
+      label: Étapes pour reproduire le problème
+      description: Qu’avez-vous fait juste avant que le problème survienne ? À quelle fréquence se produit-il ?
+  - type: textarea
+    id: expected
+    attributes:
+      label: Quel résultat attendiez-vous ?
+  - type: textarea
+    id: actual
+    attributes:
+      label: Que s’est-il passé ?
+      description: Si un message d’erreur s’est affiché, recopiez-le ici.
+    validations:
+      required: true
