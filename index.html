@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BraidArt Privacy Policy / Politique de confidentialité</title>
+  <title>App support and privacy / Assistance et confidentialité</title>
   <style>
     :root {
       color-scheme: light dark;
@@ -29,7 +29,7 @@
       margin-block: 0.75rem 2.5rem;
     }
 
-    h1, h2 {
+    h1, h2, h3 {
       line-height: 1.2;
     }
 
@@ -41,6 +41,24 @@
     h2 {
       margin-block: 0 1rem;
       font-size: 1.5rem;
+    }
+
+    h3 {
+      margin-block: 2rem 1rem;
+    }
+
+    .report {
+      display: inline-block;
+      padding: 0.65rem 1rem;
+      border-radius: 0.5rem;
+      background: light-dark(#1456a0, #9ac5ff);
+      color: light-dark(#fff, #171a1f);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .report:hover {
+      text-decoration: underline;
     }
 
     section + section {
@@ -55,31 +73,53 @@
     }
 
     a:focus-visible {
-      outline: 2px solid currentColor;
+      outline: 2px solid light-dark(#1456a0, #9ac5ff);
       outline-offset: 3px;
     }
   </style>
 </head>
 <body>
   <main>
-    <h1>BraidArt</h1>
+    <h1>App support / <span lang="fr">Assistance</span></h1>
     <nav aria-label="Language / Langue">
       <a href="#en" lang="en">English</a>
       <a href="#fr" lang="fr">Français</a>
     </nav>
 
-    <section id="en" lang="en" aria-labelledby="policy-en">
-      <h2 id="policy-en">Privacy Policy</h2>
-      <p>BraidArt does not track you. The app does not collect or record personal information or usage activity for the developer. It does not send analytics or telemetry.</p>
-      <p>BraidArt processes the images and videos you open on your device and saves your app preferences locally. You choose where to save, export or share your files.</p>
-      <p>For privacy questions, <a href="https://github.com/christophe0606/BraidArtBugs/issues/new">open an issue on GitHub</a>. Please leave out personal information.</p>
+    <section id="en" lang="en" aria-labelledby="support-en">
+      <h2 id="support-en">Report a bug</h2>
+      <p>You can report a problem with any of my apps on the App Store. Start the title with the app’s name and include the following details.</p>
+      <ul>
+        <li>App version, device model and operating system version</li>
+        <li>Steps to reproduce the problem</li>
+        <li>What you expected and what happened instead</li>
+      </ul>
+      <p><strong>Reports are public.</strong> Remove personal information from your text, screenshots and logs before posting.</p>
+      <a class="report" href="https://github.com/christophe0606/BraidArtBugs/issues/new?template=bug-en.yml">Report a bug on GitHub</a>
+
+      <h3 id="policy-en">Privacy policy</h3>
+      <p>This policy applies to apps that link to this page as their privacy policy on the App Store.</p>
+      <p>The app does not track you. It does not collect or record personal information or usage activity for the developer. It does not send analytics or telemetry.</p>
+      <p>The app stores preferences locally. If you open images or videos, the app processes them on your device. You choose where to save, export or share your files.</p>
+      <p>To ask a privacy question, <a href="https://github.com/christophe0606/BraidArtBugs/issues/new">open an issue on GitHub</a>. Include the app’s name and leave out personal information.</p>
     </section>
 
-    <section id="fr" lang="fr" aria-labelledby="policy-fr">
-      <h2 id="policy-fr">Politique de confidentialité</h2>
-      <p>BraidArt ne pratique aucun suivi de ses utilisateurs. L’application ne collecte ni n’enregistre de données personnelles ou de données d’utilisation pour le développeur. Elle n’envoie aucune donnée d’analyse ou de télémétrie.</p>
-      <p>BraidArt traite sur votre appareil les images et les vidéos que vous ouvrez et y enregistre vos préférences. Vous choisissez la destination des fichiers que vous enregistrez, exportez ou partagez.</p>
-      <p>Pour toute question sur la confidentialité, <a href="https://github.com/christophe0606/BraidArtBugs/issues/new">ouvrez un ticket sur GitHub</a>. Merci de ne pas y inclure de données personnelles.</p>
+    <section id="fr" lang="fr" aria-labelledby="support-fr">
+      <h2 id="support-fr">Signaler un bogue</h2>
+      <p>Vous pouvez signaler un problème dans l’une de mes applications disponibles sur l’App Store. Commencez le titre par le nom de l’application et précisez les éléments suivants.</p>
+      <ul>
+        <li>Version de l’application, modèle de l’appareil et version du système</li>
+        <li>Étapes pour reproduire le problème</li>
+        <li>Résultat attendu et résultat obtenu</li>
+      </ul>
+      <p><strong>Les tickets sont publics.</strong> Avant de publier, retirez toute information personnelle du texte, des captures d’écran et des journaux de diagnostic.</p>
+      <a class="report" href="https://github.com/christophe0606/BraidArtBugs/issues/new?template=bug-fr.yml">Signaler un bogue sur GitHub</a>
+
+      <h3 id="policy-fr">Politique de confidentialité</h3>
+      <p>Cette politique s’applique aux applications dont la fiche App Store renvoie à cette page pour la politique de confidentialité.</p>
+      <p>L’application ne pratique aucun suivi de ses utilisateurs. Elle ne collecte ni n’enregistre de données personnelles ou de données d’utilisation pour le développeur. Elle n’envoie aucune donnée d’analyse ou de télémétrie.</p>
+      <p>L’application enregistre vos préférences localement. Si vous ouvrez des images ou des vidéos, elle les traite sur votre appareil. Vous choisissez la destination des fichiers que vous enregistrez, exportez ou partagez.</p>
+      <p>Pour toute question sur la confidentialité, <a href="https://github.com/christophe0606/BraidArtBugs/issues/new">ouvrez un ticket sur GitHub</a>. Indiquez le nom de l’application sans inclure de données personnelles.</p>
     </section>
   </main>
 </body>

@@ -1,19 +1,27 @@
-# BraidArt Bug Reports / Signalement de bogues BraidArt
+# App Store bug reports / Signalement de bogues
 
 [English](#english) · [Français](#français)
 
 ## English
 
-Use this repository to report bugs in BraidArt. [Open an issue](https://github.com/christophe0606/BraidArtBugs/issues/new) and include the BraidArt version, your device and OS version, the steps to reproduce the issue, what happened, and what you expected to happen.
+Use this repository to report bugs in any of my apps on the App Store. Open one report per problem and start the title with the app’s name.
 
-BraidArt is a personal project. I have limited time to review reports, so I may be unable to respond to or fix every issue.
+**[Report a bug on GitHub](https://github.com/christophe0606/BraidArtBugs/issues/new?template=bug-en.yml)**
 
-Please remove personal information from your report and any attached screenshots.
+Please include the app name and version, your device model and operating system version, the steps to reproduce the problem, what you expected and what happened instead.
+
+**Reports are public.** Remove personal information from your text, screenshots and logs before posting.
+
+I have limited time to review reports, so I may be unable to reply to every report or fix every bug.
 
 ## Français
 
-Ce dépôt sert à signaler les bogues de BraidArt. [Ouvrez un ticket](https://github.com/christophe0606/BraidArtBugs/issues/new) et indiquez la version de BraidArt, le modèle de votre appareil, la version du système, les étapes pour reproduire le problème, le résultat obtenu et le résultat attendu.
+Vous pouvez signaler ici un bogue dans l’une de mes applications disponibles sur l’App Store. Ouvrez un ticket par problème et commencez le titre par le nom de l’application.
 
-BraidArt est un projet personnel. Le temps que je peux consacrer aux signalements est limité. Il se peut que je ne puisse pas répondre à tous les signalements ni corriger tous les bogues.
+**[Signaler un bogue sur GitHub](https://github.com/christophe0606/BraidArtBugs/issues/new?template=bug-fr.yml)**
 
-Merci de retirer toute information personnelle de votre signalement et des captures d’écran jointes.
+Indiquez le nom et la version de l’application, le modèle de votre appareil, la version du système, les étapes pour reproduire le problème, le résultat attendu et le résultat obtenu.
+
+**Les tickets sont publics.** Avant de publier, retirez toute information personnelle du texte, des captures d’écran et des journaux de diagnostic.
+
+Le temps que je peux consacrer aux signalements est limité. Je ne pourrai pas toujours répondre à chaque ticket ni corriger tous les bogues.
